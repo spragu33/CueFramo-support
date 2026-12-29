@@ -109,20 +109,24 @@ footer { border-top: 1px solid var(--line); padding: 14px 0 28px; margin-top: 36
 </header>
 <main>
   <div class="hero">
-    <div class="copy"><p class="key">iPhone and iPad</p><h1>Setup and support</h1><p>Follow the current camera, countdown, shot list and lyrics. CueRoster has a Simplified Chinese interface and works with CueDeck on Mac.</p></div>
+    <div class="copy"><p class="key">iPhone and iPad</p><h1>Setup and support</h1><p>Follow the current camera, countdown, shot list and lyrics. CueRoster works with CueDeck on Mac. You can also rehearse without a computer.</p></div>
     <div class="rail" aria-hidden="true"><b></b><i></i><i></i><i></i><i></i></div>
   </div>
   
 <section>
+  <h2>Language and appearance</h2>
+  <p>Tap the gear at the top right of the home screen or the bottom right of the monitor. Choose <strong>English</strong> or <strong>简体中文</strong>. Under Appearance, choose Follow System, Light or Dark. The default follows your device. The app remembers both settings and keeps your shot descriptions and notes as written.</p>
+</section>
+<section>
   <h2>Rehearse on your device</h2>
   <ol class="steps">
-    <li><h3>Set the frame rate</h3><p>Tap 本地排练 (Local Rehearsal) on the home screen. If your list has no frame rate, choose 24, 25, 30, 50 or 60 fps before importing. The default is 25.</p></li>
-    <li><h3>Open a shot list</h3><p>Tap 选择文件 (Choose File) for a UTF-8 CSV or TSV file, or a .cuedeck v1 project, up to 5 MB. You can also paste the sample below and tap 读取镜头表 (Read Shot List). Tap the item name to start.</p></li>
+    <li><h3>Set the frame rate</h3><p>Tap 本地排练 (Local rehearsal) on the home screen. If your list has no frame rate, choose 24, 25, 30, 50 or 60 fps before importing. The default is 25.</p></li>
+    <li><h3>Open a shot list</h3><p>Tap 选择文件 (Choose File) for a UTF-8 CSV or TSV file, or a .cuedeck v1 project, up to 5 MB. You can also paste the sample below and tap 读取镜头表 (Load shot list). Tap the item name to start.</p></li>
     <li><h3>Run the rehearsal</h3><p>Tap 播放 (Play) or 暂停 (Pause). Drag the slider or move to the previous or next shot. In Settings, tap 结束排练 (End Rehearsal) to finish. Rehearsal runs on the device without sending equipment commands.</p></li>
   </ol>
   <details><summary>Try a two-shot CSV</summary>
     <p>The columns are start time, camera, description and duration. The sample uses seconds. You can also use HH:MM:SS:FF or a frame count such as 100f. Cameras are numbered 1–48, with 0 for black.</p>
-    <pre><code>入点,机位,描述,时长
+    <pre><code>Start,Camera,Text,Duration
 0,2,Wide shot,4
 4,1,Close-up,5</code></pre>
   </details>
@@ -139,9 +143,9 @@ footer { border-top: 1px solid var(--line); padding: 14px 0 28px; margin-top: 36
 <section>
   <h2>Common questions</h2>
   <details open><summary>Why won’t the app connect after scanning?</summary><p>Check that the Mac is sharing with the local network. Allow Local Network access for CueRoster in Settings and make sure guest isolation is off. Scan the new code after changing items or restarting sharing. If camera access is unavailable, paste the link instead.</p></details>
-  <details><summary>Why did the countdown stop?</summary><p>Check whether playback is paused or the host is waiting for external timecode. In Review, tap Follow (跟播) to return to the live position. If disconnected, tap Retry (立即重试). Connection Settings (连接设置) shows the round-trip time and retry count.</p></details>
-  <details><summary>How do I see only my shots?</summary><p>Select a numbered camera, open Views and turn on Only My Camera (仅显示本机位). Select All Cameras to restore the full list. Without switcher feedback, the app follows the planned camera sequence.</p></details>
-  <details><summary>How do I clear notes or disconnect?</summary><p>Open a personal note, clear its text and save it. To end the session, open Connection Settings and tap Disconnect (断开连接). This clears all personal notes from the session.</p></details>
+  <details><summary>Why did the countdown stop?</summary><p>Check whether playback is paused or the host is waiting for external timecode. In Review, tap Go live (跟播) to return to the live position. If disconnected, tap Retry now (立即重试). Settings (设置) shows the round-trip time and retry count.</p></details>
+  <details><summary>How do I see only my shots?</summary><p>Select a numbered camera, open Views and turn on Only this camera (仅显示本机位). Select All Cameras to restore the full list. Without switcher feedback, the app follows the planned camera sequence.</p></details>
+  <details><summary>How do I clear notes or disconnect?</summary><p>Open a personal note, clear its text and save it. To end the session, open Settings and tap Disconnect (断开连接). This clears all personal notes from the session.</p></details>
 </section>
 <section class="contact">
   <h2>Contact 李兆哲</h2>
@@ -170,6 +174,10 @@ footer { border-top: 1px solid var(--line); padding: 14px 0 28px; margin-top: 36
   </div>
   
 <section>
+  <h2>语言与外观</h2>
+  <p>轻点首页右上角或监看页右下角的齿轮。在「语言」中选择<strong>简体中文</strong>或 <strong>English</strong>。外观默认跟随系统，也可以固定为浅色或深色。选择会保存在本机，切换语言不会改写镜头说明和个人笔记。</p>
+</section>
+<section>
   <h2>在本机排练</h2>
   <ol class="steps">
     <li><h3>确认帧率</h3><p>在首页轻点「本地排练」。若镜头表未标注帧率，请在导入前设置「默认帧率」。可选 24、25、30、50 或 60 fps，默认 25 fps。</p></li>
@@ -195,9 +203,9 @@ footer { border-top: 1px solid var(--line); padding: 14px 0 28px; margin-top: 36
 <section>
   <h2>常见问题</h2>
   <details open><summary>扫描成功却连不上，怎么办？</summary><p>确认 Mac 的共享范围不是「仅这台 Mac」。在系统设置中允许 CueRoster 访问本地网络，并确认网络没有开启访客隔离。切换曲目或重开共享后，请使用新二维码。相机权限只用于扫码，也可直接粘贴链接。</p></details>
-  <details><summary>倒计时为何停住了？</summary><p>先检查主机是否暂停，或正在等待外部时间码。回看时轻点「跟播」返回当前进度。若出现「连接中断」，可轻点「立即重试」。「连接设置」中可以查看网络往返延迟和重试次数。</p></details>
+  <details><summary>倒计时为何停住了？</summary><p>先检查主机是否暂停，或正在等待外部时间码。回看时轻点「跟播」返回当前进度。若出现「连接中断」，可轻点「立即重试」。「设置」中可以查看网络往返延迟和重试次数。</p></details>
   <details><summary>如何只看自己的镜头？</summary><p>先选一个具体机位，再打开「视图」，开启「仅显示本机位」。切回「所有机位」即可恢复整张镜头表。没有切换台回读时，界面根据编排显示计划机位。</p></details>
-  <details><summary>如何删除笔记和断开连接？</summary><p>打开相应镜头的个人笔记，清空后保存即可删除单条。要结束这次连接，轻点「连接设置」中的「断开连接」。断开后，本次连接的个人笔记会一并清除。</p></details>
+  <details><summary>如何删除笔记和断开连接？</summary><p>打开相应镜头的个人笔记，清空后保存即可删除单条。要结束这次连接，轻点「设置」中的「断开连接」。断开后，本次连接的个人笔记会一并清除。</p></details>
 </section>
 <section class="contact">
   <h2>联系李兆哲</h2>
